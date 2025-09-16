@@ -1,0 +1,230 @@
+// Fonts
+@import url('https://fonts.bunny.net/css?family=Nunito');
+
+// Variables
+@import 'variables';
+
+// Bootstrap
+@import 'bootstrap/scss/bootstrap';
+
+
+:root {
+
+    --content-bg-color: #1c1c1c;
+    --button-cta-color: #0c7cec;
+    --header-character-color: #464747;
+    --footer-bottom-bg-color: #303030;
+
+
+
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+img {
+    max-width: 100%;
+}
+
+ul,li {
+    list-style-type: none;
+    margin: 0;
+    padding:0;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+body {
+    height: 100vh;
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: 100px 450px auto auto auto;
+    grid-template-areas: 
+    
+    'h'
+    'j'
+    'm'
+    'c'
+    'f'
+
+    ;
+
+}
+
+.header {
+    grid-area: h;
+    background-color: white;
+    color: var(--header-character-color);
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.header img {
+    height: 90px;
+
+}
+.jumbo {
+    grid-area: j;
+    background-image: url('../img/jumbotron.jpg');
+    background-position-x: center;
+
+}
+
+.main {
+    grid-area: m;
+    background-color: var(--content-bg-color);
+}
+
+.cta {
+    grid-area: c;
+    background-color: var(--button-cta-color);
+    color: white;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 50px;
+}
+
+.footer {
+    grid-area: f;
+    display: flex;
+    flex-direction: column;
+
+}
+
+/*////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////*/
+
+
+.active {
+    height: 50px;
+    margin-top: 50px;
+    border-bottom : 6px solid var(--button-cta-color);
+}
+.in-active {
+    height: 50px;
+    margin-top: 50px;
+    border-bottom : 6px solid transparent;
+}
+
+
+.comics-container {
+    margin-top: 20px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+    gap: 10px;
+
+}
+
+.card {
+    background-color: var(--content-bg-color);
+    color: white;
+}
+.card img {
+    max-width: 100%;
+    aspect-ratio: 1;
+}
+
+
+
+
+.cta-btn button {
+    background-color: var(--button-cta-color);
+    width: 200px;
+    height: 50px;
+    border: none;
+    font-size: 1.2rem;
+
+}
+
+
+.cta p {
+    margin: 0;
+    padding: 0;
+}
+
+.cta-items {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap:5px;
+}
+
+.cta-icon img {
+    width: 60px;
+    aspect-ratio: 1;
+}
+
+/************************************************************************************************************************************************/
+
+.footer-top-nav {
+    overflow-y: hidden;
+    position: relative;
+}
+.background {
+   
+    background-image: url('../img/footer-bg.jpg');
+}
+
+.bg-logo {
+position : absolute;
+bottom: 0;
+right: 50px;
+transform: translateX(0);
+min-width: fit-content;
+}
+
+
+.footer-top-links {
+   max-width: 50%;
+    margin-left: 50px;
+}
+
+.links {
+    margin-top: 10px;
+}
+
+.links ul li a {
+    color: rgb(183, 183, 183);
+}
+
+/************************************************************************************************************************************************/
+
+.footer-bottom {
+    background-color: var(--footer-bottom-bg-color);
+    padding: 30px 0px 30px 0px;
+}
+
+.footer-bottom-wrapper {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.footer-cta-button {
+    background: transparent;
+    color: white;
+    border: 2px solid var(--button-cta-color);
+    margin-left: 50px;
+    padding: 8px 16px;
+    font-weight: bold;
+}
+
+.altre-cazzate {
+    display: flex;
+    align-items: center;
+    margin-right: 100px;
+}
+
+.altre-cazzate p {
+    margin: 0;
+    padding: 0;
+    font-weight: bold;
+    color: var(--button-cta-color);
+}
